@@ -78,7 +78,7 @@
     "eslint": "10.16.0",
     "lint-staged": "17.6.0",
     "nuxt": "4.7.1",
-    "rollup": "4.64.10",
+    "rollup": "5.2.1",
     "simple-git-hooks": "2.14.0",
     "typescript": "6.0.3",
     "unbuild": "3.6.1",
